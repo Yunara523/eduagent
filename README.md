@@ -178,7 +178,28 @@ npm run dev
 - 精排模型：BGE-Reranker（`BAAI/bge-reranker-v2-m3` 或 `bge-reranker-large`）
 - 意图分类基座：`all-MiniLM-L6-v2`；微调后的分类模型放在 `models/my_minilm`（可用 `QueryClassifier.train` + `files/training_data.jsonl` 训练）
 
+## 文档、截图与实测记录
+
+- `docs/screenshots/`：本地运行界面截图
+  - `login.png`、`dashboard.png`：登录页、系统首页
+  - `resume-upload.png`、`resume-report.png`：简历上传页、简历审查评分报告
+  - `unified-assistant-pipeline.png`、`unified-assistant-routing.png`：统一助手多 Agent 协同计划、意图路由与引导
+  - `api-docs.png`：后端 Swagger 接口文档
+  - `qa-sse-issue.png`：智能问答页面实测（当前 SSE 未推送 token，回答正文未显示，属于已知问题）
+- `docs/testing/本地运行实测记录.md`：2026-12-18 本地运行环境、接口测试、RAG 测试、简历审查测试、统一入口测试及发现的问题
+- `docs/testing/raw-results/`：本地实测原始 JSON 结果
+- `docs/thesis/`：毕业设计开题报告与中期报告（docx / pdf）
+
+![系统首页](docs/screenshots/dashboard.png)
+
+![统一助手多 Agent 协同计划](docs/screenshots/unified-assistant-pipeline.png)
+
+![简历审查评分报告](docs/screenshots/resume-report.png)
+
+![后端接口文档](docs/screenshots/api-docs.png)
+
 ## 安全说明
+
 
 - 仓库中不包含 `.env.local`、真实 API Key、JWT 密钥、数据库密码、模型权重、`node_modules`、个人简历 PDF 等敏感或大体积文件。
 - 首次运行前请根据自己的环境复制并填写 `.env.example`。

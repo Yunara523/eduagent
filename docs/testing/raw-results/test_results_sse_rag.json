@@ -1,0 +1,31 @@
+[
+  {
+    "type": "progress",
+    "stage": "理解问题中..."
+  },
+  {
+    "type": "progress",
+    "stage": "理解问题中..."
+  },
+  {
+    "type": "progress",
+    "stage": "召回相关文档..."
+  },
+  {
+    "type": "progress",
+    "stage": "召回相关文档..."
+  },
+  {
+    "type": "meta",
+    "session_id": "qa-spec-sse-01",
+    "answer_mode": "rag",
+    "confidence": 0.9702553153038025,
+    "sources": [
+      "P1_大模型微调的主要方式 > P01_大模型微调的主要方式【掌握】 > 2、大模型PEFT微调方法【掌握】 > 2.4 QLoRA",
+      "P1_大模型微调的主要方式 > P01_大模型微调的主要方式【掌握】 > 2、大模型PEFT微调方法【掌握】 > 2.3 LoRA"
+    ]
+  },
+  {
+    "type": "done"
+  }
+]
